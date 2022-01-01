@@ -2,7 +2,7 @@
 
 ### End Gate
 
-* `end_gate_height` (1.18 only)
+* `end_gate_height`
 * `end_gate_size`
 * `end_gate_spawn_distance`
 * `end_gate_distance`
